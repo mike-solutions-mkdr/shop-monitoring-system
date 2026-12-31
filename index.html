@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Shop Expiry Monitoring System - Mike Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">S</span> Store Operations</div>
+      <span class="top-label">MONITORING DASHBOARD</span>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">STORE LIFECYCLE / 90 DAYS</p>
+        <h1>Shop Expiry Monitoring System</h1>
+        <p class="subtitle">Track store creation dates, expiry deadlines and remaining days.</p>
+      </div>
+      <div class="today"><span>Today · Philippine time</span><strong id="today">—</strong></div>
+    </section>
+    <section class="summary" aria-label="Shop summary">
+      <div class="metric total"><span>Total shops</span><strong id="total">—</strong></div>
+      <div class="metric active"><span>Active</span><strong id="active">—</strong></div>
+      <div class="metric upcoming"><span>Upcoming expiry</span><strong id="upcoming">—</strong></div>
+      <div class="metric soon"><span>Expiring soon</span><strong id="soon">—</strong></div>
+      <div class="metric expired"><span>Expired</span><strong id="expired">—</strong></div>
+    </section>
+    <section aria-labelledby="shops-title">
+      <div class="section-heading"><div><p class="eyebrow">STORE DIRECTORY</p><h2 id="shops-title">Shop overview</h2></div><span class="legend">90-day monitoring window</span></div>
+      <!-- Cards are generated from the editable SHOPS list in app.js. -->
+      <div id="shops" class="shop-grid"></div>
+      <noscript><p class="notice">Enable JavaScript to display shop dates and countdowns.</p></noscript>
+    </section>
+    <footer>Store Operations <span> | </span> Dates follow Asia/Manila <span> | </span>Created by Mike Solutions</footer>
+  </main>
+</body>
+</html>
